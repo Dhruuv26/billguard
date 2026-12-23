@@ -1,0 +1,9 @@
+SUPPLY AGREEMENT
+Vendor: Sharma Industrial Supplies Pvt Ltd
+Date: 01/04/2026
+
+1. Pricing. Widget A: ₹500 per unit. Widget B: ₹300 per unit.
+2. Volume discount. A discount of 10% applies to Widget A on orders above 100 units.
+3. Fees. No handling charges shall be levied. Delivery is free of charge.
+4. Tax. GST at 18% shall be charged extra.
+5. Service levels. If monthly uptime falls below 99.5%, the Buyer receives a credit of 5% of the monthly charges.

@@ -1,0 +1,9 @@
+{
+ "findings": [],
+ "findings_total": "0.00",
+ "gst_on_overcharges": "0.00",
+ "total_overcharge": "0.00",
+ "notes": [],
+ "extraction_backend": "rules",
+ "fell_back": false
+}

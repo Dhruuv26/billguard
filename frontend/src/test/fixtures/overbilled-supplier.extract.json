@@ -1,0 +1,151 @@
+{
+ "contract": {
+  "vendor": "Sharma Industrial Supplies Pvt Ltd",
+  "contract_date": "01/04/2026",
+  "prices": [
+   {
+    "item": "Widget A",
+    "unit_price": "500",
+    "source": {
+     "text": "Widget A: ₹500 per unit.",
+     "start": 90,
+     "end": 114
+    }
+   },
+   {
+    "item": "Widget B",
+    "unit_price": "300",
+    "source": {
+     "text": "Widget B: ₹300 per unit.",
+     "start": 115,
+     "end": 139
+    }
+   }
+  ],
+  "volume_discounts": [
+   {
+    "item": "Widget A",
+    "min_qty": 100,
+    "inclusive": false,
+    "percent": "10",
+    "source": {
+     "text": "A discount of 10% applies to Widget A on orders above 100 units.",
+     "start": 160,
+     "end": 224
+    }
+   }
+  ],
+  "tiered": [],
+  "fee_rules": [
+   {
+    "name": "handling charge",
+    "allowed": false,
+    "max_amount": null,
+    "source": {
+     "text": "No handling charges shall be levied.",
+     "start": 234,
+     "end": 270
+    }
+   },
+   {
+    "name": "delivery charge",
+    "allowed": false,
+    "max_amount": null,
+    "source": {
+     "text": "Delivery is free of charge.",
+     "start": 271,
+     "end": 298
+    }
+   }
+  ],
+  "gst_percent": "18",
+  "sla": {
+   "min_uptime_percent": "99.5",
+   "credit_percent": "5",
+   "applies_to": null,
+   "source": {
+    "text": "If monthly uptime falls below 99.5%, the Buyer receives a credit of 5% of the monthly charges.",
+    "start": 361,
+    "end": 455
+   }
+  },
+  "unparsed": []
+ },
+ "invoice": {
+  "vendor": "Sharma Industrial Supplies Pvt Ltd",
+  "invoice_no": "INV-2026-0412",
+  "invoice_date": "15/11/2026",
+  "lines": [
+   {
+    "id": 1,
+    "description": "Widget A",
+    "qty": "120",
+    "unit_price": "500.00",
+    "line_total": "60000.00",
+    "is_fee": false,
+    "source": {
+     "text": "1   Widget A           120    500.00      60,000.00",
+     "start": 148,
+     "end": 199
+    }
+   },
+   {
+    "id": 2,
+    "description": "Widget B",
+    "qty": "50",
+    "unit_price": "330.00",
+    "line_total": "16500.00",
+    "is_fee": false,
+    "source": {
+     "text": "2   Widget B           50     330.00      16,500.00",
+     "start": 200,
+     "end": 251
+    }
+   },
+   {
+    "id": 3,
+    "description": "Widget B",
+    "qty": "50",
+    "unit_price": "330.00",
+    "line_total": "16500.00",
+    "is_fee": false,
+    "source": {
+     "text": "3   Widget B           50     330.00      16,500.00",
+     "start": 252,
+     "end": 303
+    }
+   },
+   {
+    "id": 4,
+    "description": "Handling Charge",
+    "qty": "1",
+    "unit_price": "250.00",
+    "line_total": "250.00",
+    "is_fee": true,
+    "source": {
+     "text": "4   Handling Charge    1      250.00      250.00",
+     "start": 304,
+     "end": 352
+    }
+   }
+  ],
+  "subtotal": "93250.00",
+  "tax_amount": "16785.00",
+  "tax_percent": "18",
+  "grand_total": "110035.00",
+  "reported_uptime_percent": "99.1"
+ },
+ "contract_text": "SUPPLY AGREEMENT\nVendor: Sharma Industrial Supplies Pvt Ltd\nDate: 01/04/2026\n\n1. Pricing. Widget A: ₹500 per unit. Widget B: ₹300 per unit.\n2. Volume discount. A discount of 10% applies to Widget A on orders above 100 units.\n3. Fees. No handling charges shall be levied. Delivery is free of charge.\n4. Tax. GST at 18% shall be charged extra.\n5. Service levels. If monthly uptime falls below 99.5%, the Buyer receives a credit of 5% of the monthly charges.\n",
+ "invoice_text": "TAX INVOICE\nVendor: Sharma Industrial Supplies Pvt Ltd\nInvoice No: INV-2026-0412\nDate: 15/11/2026\n\nSr  Description        Qty    Rate        Amount\n1   Widget A           120    500.00      60,000.00\n2   Widget B           50     330.00      16,500.00\n3   Widget B           50     330.00      16,500.00\n4   Handling Charge    1      250.00      250.00\n\nSubtotal                                  93,250.00\nGST @ 18%                                 16,785.00\nTotal                                     1,10,035.00\nUptime this month: 99.1%\n",
+ "extraction_backend": "rules",
+ "extraction_label": "Rules",
+ "fell_back": false,
+ "warnings": [],
+ "parse": {
+  "contract": "text",
+  "invoice": "text"
+ },
+ "id": "overbilled-supplier",
+ "title": "Supplier with five problems",
+ "blurb": "Missed volume discount, a wrong unit price, a duplicated line, a banned handling fee and an SLA credit that was never applied."
+}

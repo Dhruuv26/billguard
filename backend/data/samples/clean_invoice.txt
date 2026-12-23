@@ -1,0 +1,12 @@
+TAX INVOICE
+Vendor: Bharat Office Solutions LLP
+Invoice No: BOS/0412
+Date: 18/11/2026
+
+Sr  Description                         Qty            Rate                Amount
+1   A4 Copier Paper Ream                150          256.50             38,475.00
+2   Safety Helmet Yellow                 40          215.00              8,600.00
+
+Subtotal                                                                 47,075.00
+GST @ 18%                                                                 8,473.50
+Total                                                                    55,548.50

@@ -1,0 +1,17 @@
+[
+ {
+  "id": "overbilled-supplier",
+  "title": "Supplier with five problems",
+  "blurb": "Missed volume discount, a wrong unit price, a duplicated line, a banned handling fee and an SLA credit that was never applied."
+ },
+ {
+  "id": "tiers-fees-gst",
+  "title": "Tier price, fee cap and GST rate",
+  "blurb": "Packaging supplier: tape billed at the wrong tier, a delivery charge over its cap, and GST at 18% where the contract says 12%."
+ },
+ {
+  "id": "clean-invoice",
+  "title": "An invoice that follows the contract",
+  "blurb": "Everything checks out. See what a clean result looks like."
+ }
+]

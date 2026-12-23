@@ -1,0 +1,106 @@
+{
+ "contract": {
+  "vendor": "Bharat Office Solutions LLP",
+  "contract_date": "02/04/2026",
+  "prices": [
+   {
+    "item": "A4 Copier Paper Ream",
+    "unit_price": "285",
+    "source": {
+     "text": "1.1 A4 Copier Paper Ream: ₹285 per unit.",
+     "start": 112,
+     "end": 152
+    }
+   },
+   {
+    "item": "Safety Helmet Yellow",
+    "unit_price": "215",
+    "source": {
+     "text": "1.2 Safety Helmet Yellow: ₹215 per piece.",
+     "start": 153,
+     "end": 194
+    }
+   }
+  ],
+  "volume_discounts": [
+   {
+    "item": null,
+    "min_qty": 100,
+    "inclusive": false,
+    "percent": "10",
+    "source": {
+     "text": "2.1 A discount of 10% applies on orders above 100 units.",
+     "start": 215,
+     "end": 271
+    }
+   }
+  ],
+  "tiered": [],
+  "fee_rules": [
+   {
+    "name": "handling charge",
+    "allowed": false,
+    "max_amount": null,
+    "source": {
+     "text": "3.1 No handling charges shall be levied.",
+     "start": 281,
+     "end": 321
+    }
+   }
+  ],
+  "gst_percent": "18",
+  "sla": null,
+  "unparsed": []
+ },
+ "invoice": {
+  "vendor": "Bharat Office Solutions LLP",
+  "invoice_no": "BOS/0412",
+  "invoice_date": "18/11/2026",
+  "lines": [
+   {
+    "id": 1,
+    "description": "A4 Copier Paper Ream",
+    "qty": "150",
+    "unit_price": "256.50",
+    "line_total": "38475.00",
+    "is_fee": false,
+    "source": {
+     "text": "1   A4 Copier Paper Ream                150          256.50             38,475.00",
+     "start": 169,
+     "end": 250
+    }
+   },
+   {
+    "id": 2,
+    "description": "Safety Helmet Yellow",
+    "qty": "40",
+    "unit_price": "215.00",
+    "line_total": "8600.00",
+    "is_fee": false,
+    "source": {
+     "text": "2   Safety Helmet Yellow                 40          215.00              8,600.00",
+     "start": 251,
+     "end": 332
+    }
+   }
+  ],
+  "subtotal": "47075.00",
+  "tax_amount": "8473.50",
+  "tax_percent": "18",
+  "grand_total": "55548.50",
+  "reported_uptime_percent": null
+ },
+ "contract_text": "SUPPLY AGREEMENT\nVendor: Bharat Office Solutions LLP\nBuyer: Horizon Healthcare LLP\nDate: 02/04/2026\n\n1. Pricing\n1.1 A4 Copier Paper Ream: ₹285 per unit.\n1.2 Safety Helmet Yellow: ₹215 per piece.\n\n2. Volume discount\n2.1 A discount of 10% applies on orders above 100 units.\n\n3. Fees\n3.1 No handling charges shall be levied.\n\n4. Tax\n4.1 GST at 18% shall be charged extra.\n",
+ "invoice_text": "TAX INVOICE\nVendor: Bharat Office Solutions LLP\nInvoice No: BOS/0412\nDate: 18/11/2026\n\nSr  Description                         Qty            Rate                Amount\n1   A4 Copier Paper Ream                150          256.50             38,475.00\n2   Safety Helmet Yellow                 40          215.00              8,600.00\n\nSubtotal                                                                 47,075.00\nGST @ 18%                                                                 8,473.50\nTotal                                                                    55,548.50\n",
+ "extraction_backend": "rules",
+ "extraction_label": "Rules",
+ "fell_back": false,
+ "warnings": [],
+ "parse": {
+  "contract": "text",
+  "invoice": "text"
+ },
+ "id": "clean-invoice",
+ "title": "An invoice that follows the contract",
+ "blurb": "Everything checks out. See what a clean result looks like."
+}

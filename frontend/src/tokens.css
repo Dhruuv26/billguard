@@ -1,0 +1,73 @@
+/* Design tokens: the only place colours, type scale, spacing, radius and fonts are defined. */
+:root {
+  /* paper and ink */
+  --paper: #f5f0e6;
+  --surface: #fbf8f1;
+  --ink: #1b1a17;
+  --ink-2: #47443c;
+  --ink-3: #6b675c;
+  --rule: #d8d1c0;
+  --rule-faint: rgb(216 209 192 / 0.32);
+  --rule-strong: #b9b09b;
+  --margin-line: rgb(161 41 26 / 0.22);
+
+  /* one accent: deep ledger green */
+  --accent: #1f5a3d;
+  --on-accent: #fbf8f1;
+  --accent-soft: #e2eadc;
+
+  /* severity: small tags only */
+  --high: #a1291a;
+  --high-soft: #f3ddd6;
+  --med: #8a5800;
+  --med-soft: #f3e5c3;
+  --low: #55554c;
+  --low-soft: #e7e3d6;
+  --mark: #f1dc84;
+
+  /* fonts */
+  --font-display: 'Fraunces Variable', Georgia, 'Times New Roman', serif;
+  --font-ui: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+
+  /* type scale (px) */
+  --text-xs: 12px;  --lead-xs: 16px;
+  --text-sm: 14px;  --lead-sm: 20px;
+  --text-base: 16px; --lead-base: 24px;
+  --text-lg: 20px;  --lead-lg: 28px;
+  --text-xl: 28px;  --lead-xl: 32px;
+  --text-2xl: clamp(32px, 5.2vw, 44px); --lead-2xl: 1.1;
+  --text-hero: clamp(44px, 9.5vw, 72px);
+
+  /* spacing: 8px grid */
+  --s-1: 8px; --s-2: 16px; --s-3: 24px; --s-4: 32px; --s-5: 40px; --s-6: 48px; --s-8: 64px; --s-10: 80px;
+  --page: 1120px;
+
+  --radius: 2px;
+  --ring: 0 0 0 2px var(--paper), 0 0 0 4px var(--accent);
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #161510;
+    --surface: #1d1c16;
+    --ink: #ece6d6;
+    --ink-2: #c9c3b2;
+    --ink-3: #9d988a;
+    --rule: #38352b;
+    --rule-faint: rgb(56 53 43 / 0.6);
+    --rule-strong: #54503f;
+    --margin-line: rgb(224 120 100 / 0.22);
+    --accent: #7cc49b;
+    --on-accent: #12170f;
+    --accent-soft: #223127;
+    --high: #f0907f;
+    --high-soft: #3a211d;
+    --med: #e0b25a;
+    --med-soft: #35290f;
+    --low: #b2ad9c;
+    --low-soft: #2b2a22;
+    --mark: #6b5a15;
+  }
+}

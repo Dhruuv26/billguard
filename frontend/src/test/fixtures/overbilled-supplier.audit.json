@@ -1,0 +1,97 @@
+{
+ "findings": [
+  {
+   "type": "duplicate_line",
+   "severity": "high",
+   "line_id": 3,
+   "expected": "0.00",
+   "billed": "16500.00",
+   "overcharge": "16500.00",
+   "explanation": "Line 3 repeats line 2: same item, quantity, rate and amount (Widget B, 50 x ₹330.00). If you really ordered it twice, ignore this; otherwise ₹16,500.00 was billed twice.",
+   "contract_source": null,
+   "invoice_source": {
+    "text": "3   Widget B           50     330.00      16,500.00",
+    "start": 252,
+    "end": 303
+   }
+  },
+  {
+   "type": "discount_missed",
+   "severity": "medium",
+   "line_id": 1,
+   "expected": "54000.00",
+   "billed": "60000.00",
+   "overcharge": "6000.00",
+   "explanation": "120 units of Widget A qualify for the 10% volume discount (order more than 100 units), but the invoice charges the full ₹500.00 per unit. Should be ₹54,000.00, billed ₹60,000.00.",
+   "contract_source": {
+    "text": "A discount of 10% applies to Widget A on orders above 100 units.",
+    "start": 160,
+    "end": 224
+   },
+   "invoice_source": {
+    "text": "1   Widget A           120    500.00      60,000.00",
+    "start": 148,
+    "end": 199
+   }
+  },
+  {
+   "type": "sla_credit_missing",
+   "severity": "medium",
+   "line_id": null,
+   "expected": "3825.00",
+   "billed": "0.00",
+   "overcharge": "3825.00",
+   "explanation": "Uptime was 99.1%, below the 99.5% in the contract, so a 5% credit (₹3,825.00 on ₹76,500.00 of charges) is due. The invoice credits ₹0.00.",
+   "contract_source": {
+    "text": "If monthly uptime falls below 99.5%, the Buyer receives a credit of 5% of the monthly charges.",
+    "start": 361,
+    "end": 455
+   },
+   "invoice_source": null
+  },
+  {
+   "type": "price_mismatch",
+   "severity": "low",
+   "line_id": 2,
+   "expected": "15000.00",
+   "billed": "16500.00",
+   "overcharge": "1500.00",
+   "explanation": "Widget B is billed at ₹330.00 per unit; the contract price is ₹300.00. Over 50 units that is ₹1,500.00 extra.",
+   "contract_source": {
+    "text": "Widget B: ₹300 per unit.",
+    "start": 115,
+    "end": 139
+   },
+   "invoice_source": {
+    "text": "2   Widget B           50     330.00      16,500.00",
+    "start": 200,
+    "end": 251
+   }
+  },
+  {
+   "type": "unauthorized_fee",
+   "severity": "low",
+   "line_id": 4,
+   "expected": "0.00",
+   "billed": "250.00",
+   "overcharge": "250.00",
+   "explanation": "The contract rules out 'handling charge', but the invoice bills ₹250.00 for 'Handling Charge'.",
+   "contract_source": {
+    "text": "No handling charges shall be levied.",
+    "start": 234,
+    "end": 270
+   },
+   "invoice_source": {
+    "text": "4   Handling Charge    1      250.00      250.00",
+    "start": 304,
+    "end": 352
+   }
+  }
+ ],
+ "findings_total": "28075.00",
+ "gst_on_overcharges": "5053.50",
+ "total_overcharge": "33128.50",
+ "notes": [],
+ "extraction_backend": "rules",
+ "fell_back": false
+}

@@ -1,0 +1,18 @@
+PURCHASE CONTRACT
+Vendor: Kaveri Packaging Works Pvt Ltd
+Buyer: Cauvery Foods Ltd
+Date: 12/06/2026
+
+1. Pricing
+1.1 Corrugated Box 5-Ply: ₹38.50 per piece.
+1.2 Tiered pricing for Packaging Tape 48mm:
+    - 1-100 units: ₹62
+    - 101-500 units: ₹57
+    - above 500 units: ₹52
+
+2. Fees
+2.1 Delivery charges not exceeding ₹2,500 are permitted.
+2.2 No handling or fuel charges shall be levied.
+
+3. Tax
+3.1 GST at 12% shall be charged extra.
