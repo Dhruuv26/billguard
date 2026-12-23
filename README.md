@@ -114,7 +114,7 @@ Single process, as deployed: `cd frontend && npm run build`, then
 
 Tests: `pytest` in `backend/`, `npm test` in `frontend/`.
 
-### AI mode (optional)
+### AI mode
 
 | Variable | Default | |
 |---|---|---|
@@ -137,25 +137,4 @@ python -m app.extraction.llm_check ollama                             # quick mo
 python -m synth.evaluate --backends oracle,rules,ollama --skip 30     # about 20 minutes with a small local model
 python -m synth.diagnose ollama --fp                                  # inspect false findings
 ```
-
-## Deploy for free (Render)
-
-One Docker container serves the web app and the API. Render's free web service sleeps after 15 idle minutes (about a
-minute to wake) and has 512 MB RAM. Check the current terms before relying on it.
-(Hugging Face Docker Spaces are not used: they now need a paid plan.)
-
-1. Push this folder to a new GitHub repository.
-2. On [render.com](https://render.com), sign in with GitHub, choose **New → Blueprint**, pick the repository and apply
-   `render.yaml`. Confirm the instance type says **Free**. Leave `GEMINI_API_KEY` empty for Rules only.
-3. In the new service: **Settings → Deploy Hook**, copy the URL.
-4. In GitHub: **Settings → Secrets and variables → Actions → New repository secret**, name `RENDER_DEPLOY_HOOK_URL`.
-5. Push to `main`. CI lints, tests, builds the image, smoke-tests it, then triggers the deploy.
-6. Check it: `sh scripts/smoke.sh https://YOUR-SERVICE.onrender.com`
-
 The public demo is for sample or made-up documents only. Ollama is not available there.
-
-## Resume line
-
-> Built BillGuard, a contract-vs-invoice auditor (FastAPI, React, Docker) with deterministic price math and hybrid
-> rules + local-LLM extraction; on 270 held-out synthetic pairs, raised error-detection recall from 93.2% to 97.0% at
-> 98.6% precision.
