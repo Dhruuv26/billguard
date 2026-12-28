@@ -66,6 +66,26 @@ export function aiNote(backends: AiBackend[] | null): string {
   return `${where} ${how} If it fails, Rules take over.`
 }
 
+function FileHelp() {
+  return (
+    <details className="mb-5 border-y border-rule py-2 text-sm">
+      <summary className="cursor-pointer font-semibold py-1">What files work?</summary>
+      <ul className="mt-2 mb-3 pl-5 list-disc text-ink2 space-y-1">
+        <li>PDF, PNG, JPEG or plain text, up to 5 MB each. On this demo, PDFs can have 10 pages, and only the first 2 pages of a scan are read.</li>
+        <li>Invoice: one row per item, with description, quantity, rate and amount in that order.</li>
+        <li>Contract: plain sentences such as “Widget A: ₹500 per unit”, “10% discount on orders above 100 units” or “GST at 18%”.</li>
+        <li>Not read reliably: prices in a table, prices with no unit (“Widget A @ ₹500”) and percentage late fees.</li>
+        <li>Check the next screen, where you can fix or add anything that was missed.</li>
+      </ul>
+      <p className="text-ink3">
+        Try the upload with these:{' '}
+        <a className="underline text-accent" href="/examples/example-contract.txt" download>example contract</a> and{' '}
+        <a className="underline text-accent" href="/examples/example-invoice.txt" download>example invoice</a>.
+      </p>
+    </details>
+  )
+}
+
 export function Start({ samples, busy, error, aiBackends, onSample, onExtract }: {
   samples: SampleInfo[]; busy: null | 'sample' | 'extract'; error: { from: 'sample' | 'extract'; err: ApiError } | null; aiBackends: AiBackend[] | null
   onSample: (id?: string) => void; onExtract: (form: FormData) => void
@@ -118,7 +138,8 @@ export function Start({ samples, busy, error, aiBackends, onSample, onExtract }:
       </section>
 
       <section aria-labelledby="form-h" className="panel p-5 lg:p-6">
-        <h2 id="form-h" className="text-lg mb-4">Your documents</h2>
+        <h2 id="form-h" className="text-lg mb-2">Your documents</h2>
+        <FileHelp />
         {busy === 'extract' ? <Loader label="Reading the documents" detail="Scans and photos take a few seconds longer." /> : (
           <form className="space-y-5" onSubmit={e => { e.preventDefault(); if (ready(contract) && ready(invoice)) submit() }}>
             <DocInput label="Contract" doc={contract} onChange={setContract} disabled={busy !== null} />

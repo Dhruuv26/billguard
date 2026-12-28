@@ -1,0 +1,16 @@
+TAX INVOICE
+Vendor: Deccan Office Supplies LLP
+Invoice No: DOS-2026-117
+Date: 14/12/2026
+
+Sr  Description              Qty       Rate          Amount
+1   A4 Paper Ream            200     280.00       56,000.00
+2   Office Chair              12   4,800.00       57,600.00
+3   Desk Lamp                 20     850.00       17,000.00
+4   Desk Lamp                 20     850.00       17,000.00
+5   Delivery Charges           1   2,200.00        2,200.00
+6   Packaging Charges          1     600.00          600.00
+
+Subtotal                                        1,50,400.00
+GST @ 18%                                         27,072.00
+Total                                           1,77,472.00
